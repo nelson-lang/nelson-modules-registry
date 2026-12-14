@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Nelson">
+  <rect width="100" height="100" rx="22" fill="#061f3a"/>
+  <g fill="none" stroke="#f1c877" stroke-width="4" transform="translate(6 6) scale(0.88)">
+    <rect x="6" y="20" width="88" height="60" rx="2" opacity=".5"/>
+    <path d="M50 80 A30 30 0 0 1 50 20 A30 30 0 0 1 80 50 A18 18 0 0 1 62 68 A11 11 0 0 1 51 57 A7 7 0 0 1 58 50"/>
+  </g>
+</svg>
