@@ -617,9 +617,9 @@
             "description":"Reference toolbox exposing scikit-learn estimators, metrics, datasets, pipelines and model selection to Nelson, through the Nelson Python engine.",
             "license":"LGPL-3.0-or-later",
             "authors":[
-                
+                "Allan CORNET"
             ],
-            "repository":"",
+            "repository":"https://github.com/NelsonModules/scikit-learn-nelson",
             "keywords":[
                 "machine-learning",
                 "scikit-learn",
@@ -650,17 +650,58 @@
                 
             },
             "signature":"",
-            "homepage":[
-                
-            ],
-            "issues":[
-                
-            ],
-            "documentation":[
-                
-            ],
+            "homepage":"https://github.com/NelsonModules/scikit-learn-nelson",
+            "issues":"https://github.com/NelsonModules/scikit-learn-nelson/issues",
+            "documentation":"https://github.com/NelsonModules/scikit-learn-nelson#readme",
             "source":"https://github.com/NelsonModules/scikit-learn-nelson/releases/download/v1.1.0/sklearn-all-1.1.0.nmz",
             "checksum":"6ec606fa6ce67701a4f24c022acac86d091ec74974963100cf98e826b9a89aae"
+        },
+        {
+            "name":"sklearn",
+            "version":"1.1.1",
+            "title":"scikit-learn for Nelson",
+            "summary":"Machine learning in Nelson with scikit-learn (Python engine + classdef).",
+            "description":"Reference toolbox exposing scikit-learn estimators, metrics, datasets, pipelines and model selection to Nelson, through the Nelson Python engine.",
+            "license":"LGPL-3.0-or-later",
+            "authors":[
+                "Allan CORNET"
+            ],
+            "repository":"https://github.com/NelsonModules/scikit-learn-nelson",
+            "keywords":[
+                "machine-learning",
+                "scikit-learn",
+                "sklearn",
+                "python",
+                "classification",
+                "regression",
+                "clustering"
+            ],
+            "tags":[
+                "machine-learning",
+                "scikit-learn",
+                "sklearn",
+                "python",
+                "classification",
+                "regression",
+                "clustering"
+            ],
+            "package_type":"source",
+            "platforms":[
+                "all"
+            ],
+            "nelson":">=2.0.0",
+            "dependencies":{
+                
+            },
+            "artifacts":{
+                
+            },
+            "signature":"",
+            "homepage":"https://github.com/NelsonModules/scikit-learn-nelson",
+            "issues":"https://github.com/NelsonModules/scikit-learn-nelson/issues",
+            "documentation":"https://github.com/NelsonModules/scikit-learn-nelson#readme",
+            "source":"https://github.com/NelsonModules/scikit-learn-nelson/releases/download/v1.1.1/sklearn-all-1.1.1.nmz",
+            "checksum":"9debe314075a3204e977f430c6fe8f420e38f49711aec74ce63e8e42c34985ae"
         }
     ]
 }
